@@ -1,12 +1,12 @@
 {
   "benchmarks": {
-    "chunk_list_10k_ops_sec": 135166.9041,
-    "url_query_stringify_latency_us": 4.8398,
-    "group_by_hash_throughput_mb_s": 169.9168
+    "chunk_list_10k_ops_sec": 135328.4188,
+    "url_query_stringify_latency_us": 4.8655,
+    "group_by_hash_throughput_mb_s": 167.5409
   },
   "status": "passing",
   "web_standards_compliance": 100,
-  "last_evaluated": "2026-12-02T05:51:04Z",
-  "evaluation_cycle": 5525,
-  "telemetry_signature": "81421173df0c"
+  "last_evaluated": "2026-12-02T05:36:04Z",
+  "evaluation_cycle": 5526,
+  "telemetry_signature": "67c0fcad2973"
 }
